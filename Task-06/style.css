@@ -1,0 +1,50 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+}
+
+/* Батырма */
+.btn-animate{
+    position:relative;
+    padding:16px 40px;
+    font-size:18px;
+    color:#fff;
+    background:#725ac1;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    overflow:hidden;
+    transition:transform .2s ease, box-shadow .2s ease;
+}
+
+/* Hover кезіндегі көтерілу */
+.btn-animate:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(114,90,193,.45);
+}
+
+/* Толқын эффект */
+.btn-animate::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:rgba(255,255,255,.25);
+    transform:skewX(-25deg);
+    transition:left .5s ease;
+}
+
+.btn-animate:hover::before{
+    left:120%;
+}
+
+/* Click эффект */
+.btn-animate:active{
+    transform:scale(.95);
+}
