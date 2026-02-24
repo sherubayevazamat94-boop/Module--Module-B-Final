@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  background-color: #3498db;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab; /* Қол таңбасы */
+  user-select: none; /* Мәтін белгіленбейді */
+  position: absolute;
+  top: 100px;
+  left: 100px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: background 0.3s;
+}
+
+.box:active {
+  cursor: grabbing; /* Ұстаған кездегі таңба */
+  background-color: #2980b9;
+}
