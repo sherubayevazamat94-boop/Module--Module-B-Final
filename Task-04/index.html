@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Тапсырмалар тізімі</h2>
+
+        <form id="todo-form">
+            <input type="text" id="todo-title" placeholder="Тапсырма тақырыбы..." required>
+            <textarea id="todo-desc" placeholder="Толық сипаттамасы..."></textarea>
+            
+            <select id="todo-category">
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+                <option value="Urgent">Urgent</option>
+            </select>
+            
+            <button type="submit" id="add-btn">Қосу</button>
+        </form>
+
+        <hr>
+
+        <div class="filters">
+            <button class="filter-btn" data-category="All">All</button>
+            <button class="filter-btn" data-category="Work">Work</button>
+            <button class="filter-btn" data-category="Personal">Personal</button>
+            <button class="filter-btn" data-category="Urgent">Urgent</button>
+        </div>
+
+        <ul id="todo-list">
+            </ul>
+    </div>
+
+    <script src="js/todo.js"></script>
+</body>
+</html>

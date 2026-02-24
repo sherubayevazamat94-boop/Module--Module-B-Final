@@ -1,0 +1,124 @@
+/* Жалпы контейнер стилі */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Форма элементтері */
+#todo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input, textarea, select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+/* Тапсырмалар тізімі */
+#todo-list {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    transition: 0.3s;
+}
+
+/* Тапсырма мазмұны мен Badge (белгіше) */
+.todo-content { 
+    display: flex; 
+    align-items: flex-start; 
+    gap: 12px; 
+}
+
+.text-group strong {
+    display: block;
+    font-size: 1.1em;
+}
+
+.badge { 
+    font-size: 0.75em; 
+    background: #e9ecef; 
+    padding: 2px 8px; 
+    border-radius: 12px; 
+    color: #495057;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Батырмалар тобы */
+.actions { 
+    display: flex; 
+    gap: 8px; 
+}
+
+.edit-btn { 
+    background: #ffc107; 
+    border: none; 
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer; 
+}
+
+.delete-btn { 
+    background: #dc3545; 
+    color: white; 
+    border: none; 
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer; 
+}
+
+/* Аяқталған тапсырманың күйі */
+.todo-item.completed {
+    opacity: 0.5;
+}
+
+.todo-item.completed strong, 
+.todo-item.completed p {
+    text-decoration: line-through;
+    color: #6c757d;
+}
+
+/* Сүзу батырмалары */
+.filters {
+    margin: 15px 0;
+    display: flex;
+    gap: 5px;
+}
+
+.filter-btn {
+    border: 1px solid #007bff;
+    background: white;
+    color: #007bff;
+    padding: 5px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.filter-btn:focus, .filter-btn.active {
+    background-color: #007bff;
+    color: white;
+    outline: none;
+}
