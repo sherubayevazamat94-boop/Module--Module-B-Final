@@ -1,0 +1,68 @@
+/* Жалпы фон мен ортаға қою */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+}
+
+/* Негізгі блок (су жиналатын жер) */
+.drip-container {
+    position: relative;
+    width: 300px;
+    height: 60px; /* Биіктігін сәл азайттық */
+    background: #c200fd;
+    border-radius: 0 0 40px 40px; /* Жиегін жұмсарттық */
+}
+
+/* Тамшылардың ортақ стилі */
+.drip {
+    position: absolute;
+    top: 100%; /* Контейнердің астынан басталады */
+    width: 20px;
+    height: 20px;
+    background: #c200fd;
+    border-radius: 0 0 50% 50%; /* Төменгі жағы жұмыр */
+    opacity: 0;
+    animation: drip-animation 3s infinite cubic-bezier(0.5, 0, 0.8, 0.5);
+}
+
+/* Әр тамшының позициясы мен кідірісі */
+.drip:nth-child(1) { left: 10%; animation-delay: 0s; }
+.drip:nth-child(2) { left: 30%; animation-delay: 0.6s; }
+.drip:nth-child(3) { left: 50%; animation-delay: 1.2s; }
+.drip:nth-child(4) { left: 75%; animation-delay: 1.8s; }
+.drip:nth-child(5) { left: 90%; animation-delay: 2.4s; }
+
+/* Жақсартылған анимация */
+@keyframes drip-animation {
+    0% {
+        top: 0;
+        height: 0;
+        width: 25px;
+        opacity: 1;
+    }
+    30% {
+        /* Тамшының созылуы (үзілер алдында) */
+        height: 60px;
+        width: 15px;
+        top: 0;
+        opacity: 1;
+    }
+    50% {
+        /* Үзіліп, төмен түсуі */
+        height: 25px;
+        width: 20px;
+        top: 150px;
+        opacity: 1;
+    }
+    100% {
+        /* Жерге жете бере жоғалуы */
+        height: 10px;
+        width: 30px;
+        top: 250px;
+        opacity: 0;
+    }
+}
