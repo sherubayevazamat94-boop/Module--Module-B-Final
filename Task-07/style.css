@@ -1,0 +1,63 @@
+/* Беттің ортасына қою */
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Мәзірдің сыртқы қабығы */
+.navbar {
+  background-color: #ffffff;
+  padding: 10px 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+/* Сілтемелер стилі */
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 8px 0;
+  display: inline-block;
+}
+
+/* Анимация: Астындағы сызық (Бастапқы күйі) */
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background-color: #e8e8e8; /* Сұралған түс */
+  transition: width 0.3s ease-in-out;
+}
+
+/* Меңзерді апарғанда сызықтың шығуы */
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Мәтін түсінің аздап өзгеруі */
+.nav-links a:hover {
+  color: #777;
+}
