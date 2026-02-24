@@ -1,0 +1,32 @@
+/* Контейнерді экран ортасына қою */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+/* Дөңгелек стилі */
+.rotating-wheel {
+    width: 200px; /* Қалауыңызша өзгертіңіз */
+    height: auto;
+    
+    /* Анимацияны қосу: 
+       spin - атауы, 
+       4s - уақыты, 
+       linear - бірқалыпты жылдамдық, 
+       infinite - тоқтаусыз */
+    animation: spin 4s linear infinite;
+}
+
+/* Айналу логикасын сипаттау */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
