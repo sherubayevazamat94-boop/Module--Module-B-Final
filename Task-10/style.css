@@ -1,0 +1,43 @@
+/* Ортаға қою үшін */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #f9f9f9;
+  font-family: sans-serif;
+}
+
+.input-container {
+  width: 300px;
+}
+
+.custom-input {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none; 
+  transition: all 0.3s ease-in-out;
+  background-color: white;
+  box-sizing: border-box; /* Өлшемдері дәл болу үшін */
+}
+
+/* Фокус алған кездегі анимация */
+.custom-input:focus {
+  border-color: #c200fd; /* Сұралған күлгін түс */
+  box-shadow: 0 0 12px rgba(194, 0, 253, 0.4); /* Неонды шұғыла */
+  transform: translateY(-2px); /* Жоғары аздап көтерілу */
+}
+
+/* Мәтін жазылатын орынның стилі */
+.custom-input::placeholder {
+  color: #aaa;
+  transition: opacity 0.3s;
+}
+
+.custom-input:focus::placeholder {
+  opacity: 0.4;
+}
